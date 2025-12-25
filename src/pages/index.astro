@@ -1,0 +1,37 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.tsx";
+import WhySection from "../components/WhySection.tsx";
+import NotSection from "../components/NotSection.tsx";
+import Steps from "../components/Steps.tsx";
+import Rules from "../components/Rules.tsx";
+import CTA from "../components/CTA.tsx";
+import Footer from "../components/Footer.astro";
+import MouseFollower from "../components/MouseFollower.tsx";
+---
+
+<Layout title="Teens Curiosos | Tu refugio tranquilo">
+	<main class="overflow-x-hidden">
+		<MouseFollower client:load />
+
+		<!-- Hero (client:load for immediate animation) -->
+		<Hero client:load />
+
+		<!-- Why (client:visible for scroll animation) -->
+		<WhySection client:visible />
+
+		<!-- Not This -->
+		<NotSection client:visible />
+
+		<!-- Steps -->
+		<Steps client:visible />
+
+		<!-- Rules -->
+		<Rules client:visible />
+
+		<!-- CTA -->
+		<CTA client:load />
+	</main>
+
+	<Footer />
+</Layout>
